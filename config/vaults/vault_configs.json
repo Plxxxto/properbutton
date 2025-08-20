@@ -1,0 +1,74 @@
+{
+  "hw_vault_001": {
+    "vault_id": "hw_vault_001",
+    "vault_type": "hardware_wallet",
+    "name": "Primary Hardware Wallet",
+    "security_level": "enhanced",
+    "threshold_amount": 1000,
+    "connection_config": {
+      "wallet_type": "ledger",
+      "derivation_path": "m/44'/60'/0'/0/0",
+      "confirmation_required": true,
+      "backup_phrase_location": "secure_physical_storage"
+    },
+    "is_active": false,
+    "last_health_check": "2025-07-31T02:18:50.548506",
+    "success_rate": 100.0
+  },
+  "hsm_vault_001": {
+    "vault_id": "hsm_vault_001",
+    "vault_type": "cloud_hsm",
+    "name": "Cloud HSM Vault",
+    "security_level": "institutional",
+    "threshold_amount": 10000,
+    "connection_config": {
+      "provider": "aws_kms",
+      "key_id": "placeholder",
+      "region": "us-east-1",
+      "encryption_context": {
+        "application": "crypto_trading"
+      }
+    },
+    "is_active": false,
+    "last_health_check": "2025-07-31T02:18:50.548517",
+    "success_rate": 100.0
+  },
+  "multisig_vault_001": {
+    "vault_id": "multisig_vault_001",
+    "vault_type": "multisig_vault",
+    "name": "3-of-5 Multisig Vault",
+    "security_level": "institutional",
+    "threshold_amount": 10000,
+    "connection_config": {
+      "threshold": 3,
+      "total_signers": 5,
+      "signer_roles": [
+        "trader",
+        "risk_manager",
+        "compliance",
+        "backup1",
+        "backup2"
+      ],
+      "contract_address": "placeholder"
+    },
+    "is_active": false,
+    "last_health_check": "2025-07-31T02:18:50.548521",
+    "success_rate": 100.0
+  },
+  "custody_vault_001": {
+    "vault_id": "custody_vault_001",
+    "vault_type": "institutional_custody",
+    "name": "Institutional Custody",
+    "security_level": "enterprise",
+    "threshold_amount": 100000,
+    "connection_config": {
+      "provider": "coinbase_custody",
+      "account_id": "placeholder",
+      "api_credentials": "placeholder",
+      "insurance_coverage": 1000000
+    },
+    "is_active": false,
+    "last_health_check": "2025-07-31T02:18:50.548525",
+    "success_rate": 100.0
+  }
+}

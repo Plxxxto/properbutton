@@ -1,0 +1,1 @@
+timestamp,symbol,side,quantity,price,notional,equity_before,equity_after,mode,order_id,exchange,fees,slippage,execution_time_ms,strategy,regime,confidence

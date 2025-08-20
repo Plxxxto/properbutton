@@ -1,0 +1,34 @@
+{
+  "scaling_thresholds": {
+    "standard_limit": 1000,
+    "enhanced_required": 10000,
+    "institutional_required": 100000,
+    "enterprise_required": 1000000
+  },
+  "vault_preferences": {
+    "preferred_hardware_wallets": [
+      "ledger",
+      "trezor",
+      "coldcard"
+    ],
+    "preferred_cloud_hsm": [
+      "aws_kms",
+      "azure_key_vault",
+      "gcp_kms"
+    ],
+    "preferred_custody": [
+      "coinbase_custody",
+      "bitgo",
+      "fireblocks"
+    ]
+  },
+  "security_requirements": {
+    "multisig_threshold": 3,
+    "confirmation_blocks": 6,
+    "audit_trail_required": true,
+    "insurance_required_above": 100000
+  },
+  "health_check_interval": 300,
+  "operation_timeout": 1800,
+  "backup_vault_required": true
+}

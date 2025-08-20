@@ -1,0 +1,7 @@
+{
+  "encryption_enabled": true,
+  "audit_logging": true,
+  "session_timeout": 3600,
+  "max_failed_attempts": 5,
+  "rate_limit_per_minute": 60
+}

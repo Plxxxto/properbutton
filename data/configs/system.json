@@ -1,0 +1,7 @@
+{
+  "log_level": "INFO",
+  "health_check_interval": 30,
+  "max_memory_mb": 2048,
+  "worker_threads": 4,
+  "cache_ttl_seconds": 300
+}

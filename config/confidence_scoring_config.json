@@ -1,0 +1,38 @@
+{
+  "factor_weights": {
+    "technical_score": 0.2,
+    "whale_activity_score": 0.15,
+    "volume_score": 0.1,
+    "trend_score": 0.15,
+    "volatility_score": 0.1,
+    "sentiment_score": 0.1,
+    "timing_score": 0.08,
+    "historical_accuracy": 0.07,
+    "market_conditions": 0.03,
+    "risk_assessment": 0.02
+  },
+  "confidence_thresholds": {
+    "very_low": 0.2,
+    "low": 0.4,
+    "medium": 0.6,
+    "high": 0.8,
+    "very_high": 1.0
+  },
+  "position_size_mapping": {
+    "very_low": 0.02,
+    "low": 0.05,
+    "medium": 0.08,
+    "high": 0.15,
+    "very_high": 0.25
+  },
+  "risk_level_mapping": {
+    "very_low": "VERY_HIGH",
+    "low": "HIGH",
+    "medium": "MEDIUM",
+    "high": "LOW",
+    "very_high": "VERY_LOW"
+  },
+  "learning_rate": 0.1,
+  "min_historical_samples": 10,
+  "accuracy_decay_factor": 0.95
+}

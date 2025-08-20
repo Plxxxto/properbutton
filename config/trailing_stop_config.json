@@ -1,0 +1,15 @@
+{
+  "default_trailing_percentage": 3.0,
+  "min_trailing_percentage": 1.0,
+  "max_trailing_percentage": 10.0,
+  "atr_multiplier": 2.0,
+  "update_frequency": 30,
+  "position_size_threshold": 1000,
+  "fibonacci_levels": [
+    1.618,
+    2.618,
+    4.236
+  ],
+  "adaptive_volatility_window": 20,
+  "emergency_stop_percentage": 15.0
+}
